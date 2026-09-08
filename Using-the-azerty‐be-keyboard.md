@@ -15,17 +15,20 @@ The examples below use the **Belgian AZERTY keyboard layout**.
 | Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | A1 then \<SPACE\> | 𓀀 |
-| \<ALTGR\> + \<SPACE\> | Convert hieroglyph to Gardiner code  (sign before cursor must be a hieroglyph) |
-| \<ALTGR\> + \<)\> | Previous sign (sign before cursor must be a hieroglyph) |
-| \<ALTGR\> + \<-\> | Next sign (sign before cursor must be a hieroglyph) |
-| \<SHIFT\> + \<ALTGR\> + \<,\> | Previous Gardiner group (sign before cursor must be a hieroglyph) |
-| \<SHIFT\> + \<ALTGR\> + \<;\> | Next Gardiner group (sign before cursor must be a hieroglyph) |
-| \<ALTGR\> + \<=> | Rotate clockwise (sign before cursor must be a hieroglyph) |
+| \<ALTGR\> + \<SPACE\> | Convert the hieroglyph immediately preceding the cursor to its Gardiner code |
+| \<ALTGR\> + \<)\> | Previous sign in Gardiner order (the preceding character must be a hieroglyph) |
+| \<ALTGR\> + \<-\> | Next sign in Gardiner order (the preceding character must be a hieroglyph) |
+| \<SHIFT\> + \<ALTGR\> + \<,\> | Previous Gardiner group (the preceding character must be a hieroglyph) |
+| \<SHIFT\> + \<ALTGR\> + \<;\> | Next Gardiner group (the preceding character must be a hieroglyph) |
+| \<ALTGR\> + \<=> | Rotate the preceding hieroglyph one step clockwise|
 
-In general, individual signs can be entered:
-* using their Gardiner code followed by \<SPACE\> (in some cases, hitting \<SPACE\> more than once lets one access variants)
-* variants are usually referred using the "O29a" convention
-* using [phonetic shortcuts](https://htmlpreview.github.io/?https://github.com/PhilHen/HieroglyphicKeyboards/blob/main/Jsesh_phonetic_shortcuts.html), cycling using \<SPACE\>. These phonetic shortcuts have been extracted from JSesh. 
+In general, individual signs can be entered in either of the following ways:
+- by typing their **Gardiner code** followed by `<SPACE>`; in some cases, pressing `<SPACE>` repeatedly cycles through available variants;
+- by using the [phonetic shortcuts](https://htmlpreview.github.io/?https://github.com/PhilHen/HieroglyphicKeyboards/blob/main/Jsesh_phonetic_shortcuts.html), which are derived from JSesh phonetic shortcuts. Pressing `<SPACE>` cycles through the signs with the same phonetic representation.
+
+Variants are generally designated using the `Gardiner + letter` notation, for example `O29a`.
+
+
   
 # Brackets
 | Keyboard keys (Belgian AZERTY) | Result |
@@ -45,6 +48,8 @@ See https://unicode.org/charts/PDF/U13430.pdf
 | \<c\> then \<SPACE\><br/>/hj then \<SPACE\><br/>hj/ then \<SPACE\><br/> hj then \<SPACE\><br/>\<*\> then \<SPACE\>|horizontal joiner ("*" in JSesh, "juxtaposition" in MdC)|
 | ss then \<SPACE\><br/>/ss then \<SPACE\><br/>ss/ then \<SPACE\><br/>\<ALTGR\> + \<ç\>|begin segment (gives control over the sequence of application of format controls)|
 | se then \<SPACE\><br/>/se then \<SPACE\><br/>se/ then \<SPACE\><br/>\<ALTGR\> + \<à\>|end segment (gives control over the sequence of application of format controls)|
+
+The **start** and **end** positions are defined relative to the writing direction: for left-to-right writing, *start* means left and *end* means right.
 
 Inserts can be done at 7 positions, as illustrated below. Note that it is preferred to use the mi/ syntax (with a forward slash at the end /), since other syntaxes may collide with phonetic sign abreviations (e.g. mi = 𓏇)
 
