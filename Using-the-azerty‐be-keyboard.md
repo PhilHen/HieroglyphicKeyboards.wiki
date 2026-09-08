@@ -134,8 +134,19 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| \u{1343F} |
 
 # Transliteration
-
-TO BE COMPLETED
+| Keyboard keys (azerty be) | Result | 
+| --- | --- | 
+| \<ALTGR\>+\<a\>|ꜣ Alef (lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<a\>|Ꜣ Alef (upper-case) |
+| \<ALTGR\>+\<ù\>|ꜣ Ayin(lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<ù\>|Ꜣ Ayin(upper-case) |
+| \<ALTGR\>+\<s\>|š (lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<s\>|Š (upper-case) |
+| \<ALTGR\>+\<t\>|ḏ (lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<t\>|Ḏ (upper-case) |
+| \<ALTGR\>+\<d\>|ṯ (lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<d\>|Ṯ (upper-case) |
+TO BE COMPLETED WITH yod and various h
 
 # Rotations and mirroring
 
