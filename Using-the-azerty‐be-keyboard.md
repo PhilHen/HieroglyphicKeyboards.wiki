@@ -104,8 +104,12 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | --- | --- | --- |
 | hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclosure is continued over the next signs)|\u{13258}\u{1343C} |
 | hwtbb \<SPACE\><br/>/hwtbb \<SPACE\><br/>hwtbb/ \<SPACE\>|𓉙𓐼 HWT Bottom (low) enclosure Beginning (enclosure is continued over the next signs)|\u{13259}\u{1343C} |
-| hwttb \<SPACE\><br/>/hwttb \<SPACE\><br/>hwttb/ \<SPACE\>|𓉙𓐼 HWT Top (high) enclosure Beginning (enclosure is continued over the next signs)|\u{1325A}\u{1343C} |
-| hwte \<SPACE\><br/>/hwte \<SPACE\><br/>hwte/ \<SPACE\>|𓐽𓉝 HWT enclosure End|\u{1343D}\u{1325D} |
+| hwttb \<SPACE\><br/>/hwttb \<SPACE\><br/>hwttb/ \<SPACE\>|𓉚𓐼 HWT Top (high) enclosure Beginning (enclosure is continued over the next signs)|\u{1325A}\u{1343C} |
+| hwtbe \<SPACE\><br/>/hwtbe \<SPACE\><br/>hwtbe/ \<SPACE\>|HWT Bottom (low) enclosure End|\u{1343D}\u{1325C} |
+| hwtte \<SPACE\><br/>/hwtte \<SPACE\><br/>hwtte/ \<SPACE\>|HWT Top (high) enclosure End|\u{1343D}\u{1325B} |
+| hwte \<SPACE\><br/>/hwte \<SPACE\><br/>hwte/ \<SPACE\>|HWT enclosure End|\u{1343D}\u{1325D} |
+| hwtfb \<SPACE\><br/>/hwtfb \<SPACE\><br/>hwtfb/ \<SPACE\>|𓊈𓐾 HWT walled (crenelated) enclosure Beginning (enclosure is continued over the next signs)|\u{13288}\u{1343E} |
+| hwtfe \<SPACE\><br/>/hwtfe \<SPACE\><br/>hwtfe/ \<SPACE\>|HWT walled (crenelated) enclosure End|\u{1343F}\u{13289} |
 
 
 
