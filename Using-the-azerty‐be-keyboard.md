@@ -133,21 +133,6 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| \u{1343E} |
 | ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| \u{1343F} |
 
-# Transliteration
-| Keyboard keys (azerty be) | Result | 
-| --- | --- | 
-| \<ALTGR\>+\<a\>|ꜣ Alef (lower-case) |
-| \<SHIFT\>+\<ALTGR\>+\<a\>|Ꜣ Alef (upper-case) |
-| \<ALTGR\>+\<ù\>|ꜣ Ayin(lower-case) |
-| \<SHIFT\>+\<ALTGR\>+\<ù\>|Ꜣ Ayin(upper-case) |
-| \<ALTGR\>+\<s\>|š (lower-case)|
-| \<SHIFT\>+\<ALTGR\>+\<s\>|Š (upper-case) |
-| \<ALTGR\>+\<t\>|ḏ (lower-case)|
-| \<SHIFT\>+\<ALTGR\>+\<t\>|Ḏ (upper-case) |
-| \<ALTGR\>+\<d\>|ṯ (lower-case)|
-| \<SHIFT\>+\<ALTGR\>+\<d\>|Ṯ (upper-case) |
-TO BE COMPLETED WITH yod and various h
-
 # Rotations and mirroring
 
 | Keyboard keys (azerty be) | Result |
@@ -171,5 +156,27 @@ Rotations are achieved
 Mirroring is achieved by appending /m (or m/) then \<SPACE\> to a hieroglyphic sign.
 
 These codes will only have an effect if the corresponding variant is defined in the unicode hieroglyphic set. Only A1 accepts all possible rotations and symmetries.
+
+# Transliteration
+| Keyboard keys (azerty be) | Result | 
+| --- | --- | 
+| \<ALTGR\>+\<a\>|ꜣ Alef (lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<a\>|Ꜣ Alef (upper-case) |
+| \<ALTGR\>+\<i\>|ꞽ Yod (lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<i\>|Ꞽ Yod (upper-case) |
+| \<ALTGR\>+\<ù\>|ꜣ Ayin(lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<ù\>|Ꜣ Ayin(upper-case) |
+| \<ALTGR\>+\<h\>|ḥ (h dot lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<h\>|Ḥ (h dot upper-case) |
+| \<ALTGR\>+\<h\> then \<ALTGR\>+\<h\> |ḫ (h round lower-case - keep altgr pressed and hit h twice)|
+| \<SHIFT\>+\<ALTGR\>+\<h\> then \<SHIFT\>+\<ALTGR\>+\<h\>|Ḫ (h round upper-cas - keep altgr and shift pressed and hit h twice) |
+| \<ALTGR\>+\<s\>|š (lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<s\>|Š (upper-case) |
+| \<ALTGR\>+\<t\>|ḏ (d bar lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<t\>|Ḏ (d bar upper-case) |
+| \<ALTGR\>+\<d\>|ṯ (t bar lower-case)|
+| \<SHIFT\>+\<ALTGR\>+\<d\>|Ṯ (t bar upper-case) |
+TO BE COMPLETED WITH yod and various h
+
 
 
