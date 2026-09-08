@@ -178,7 +178,3 @@ These codes will only have an effect if the corresponding variant is defined in 
 | \<SHIFT\>+\<ALTGR\>+\<t\>|Ḏ (d bar upper-case) |
 | \<ALTGR\>+\<d\>|ṯ (t bar lower-case)|
 | \<SHIFT\>+\<ALTGR\>+\<d\>|Ṯ (t bar upper-case) |
-TO BE COMPLETED WITH yod and various h
-
-
-
