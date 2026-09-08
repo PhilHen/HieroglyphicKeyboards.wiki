@@ -83,6 +83,7 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 
 # Cartouches, serekhs, <i>ḥw.t</i> enclosures
 
+## Cartouches
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
 | cb then \<SPACE\><br/>/cb then \<SPACE\><br/>cb/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is continued over the next signs| \u{13379}\u{1343C} |
@@ -97,11 +98,15 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| \u{13286} |
 | cfe then \<SPACE\><br/>/cfe then \<SPACE\><br/>cfe/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - with extension code (???)| \u{1343F}\u{13287} |
 | cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)| \u{13287} |
+
+## Enclosure extension codes
+| Keyboard keys (azerty be) | Result | Unicode |
+| --- | --- | --- |
 | esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| \u{1343C} |
 | ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)| \u{1343D} |
 | ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| \u{1343E} |
 | ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| \u{1343F} |
-TO BE COMPLETED
+
 
 𓉚
 
