@@ -2,17 +2,17 @@
 Signs encoding is similar to JSesh. Except for Egyptian hieroglyph Format Controls described below, the keystrokes listed inn this document operate on the character or characters (Latin or hieroglyphic) immediately preceding the cursor.
 The examples below use the **Belgian AZERTY keyboard layout**. 
 
-* `<v>` denotes the key labelled `v` on a Belgian AZERTY keyboard
-* abc means the text abc, typed in the usual manner
-* \+ means keypresses are simultaneous
-* "then" means keypresses are successive
-* key combinations in the same cell of the table are alternatives producing the same result
+* `<v>` denotes the key labelled `v` on a Belgian AZERTY keyboard.
+* `abc` denotes the literal text `abc`, typed normally.
+* `+` denotes simultaneous key presses.
+* `then` denotes successive key presses.
+* Multiple key combinations in the same table cell are alternative syntaxes producing the same result.
 
-Note that some of the shortcuts actually produce a sequence of two unicode codepoints (like /lfx for "lost sign extended"). In those cases, you will need two backspaces to erase them.
+>**Note:** Some shortcuts produce a sequence of two Unicode code points rather than a single character (for example, `/lfx` for a wider lost-sign area).  In such cases, two Backspace presses are required to delete the complete sequence.
 
 # Gardiner signs
 
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | A1 then \<SPACE\> | 𓀀 |
 | \<ALTGR\> + \<SPACE\> | Convert hieroglyph to Gardiner code  (sign before cursor must be a hieroglyph) |
@@ -28,7 +28,7 @@ In general, individual signs can be entered:
 * using [phonetic shortcuts](https://htmlpreview.github.io/?https://github.com/PhilHen/HieroglyphicKeyboards/blob/main/Jsesh_phonetic_shortcuts.html), cycling using \<SPACE\>. These phonetic shortcuts have been extracted from JSesh. 
   
 # Brackets
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | \<ALTGR\> + \<^\>|⸢ TOP LEFT HALF BRACKET|
 | \<ALTGR\> + \<$\>|⸣ TOP RIGHT HALF BRACKET|
@@ -39,7 +39,7 @@ In general, individual signs can be entered:
 
 # Format controls
 See https://unicode.org/charts/PDF/U13430.pdf 
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | \<v\> then \<SPACE\><br/>/vj then \<SPACE\><br/>vj/ then \<SPACE\><br/> vj then \<SPACE\><br/>\<:\> then \<SPACE\>|vertical joiner (":" in JSesh, "subordination" in MdC)|
 | \<c\> then \<SPACE\><br/>/hj then \<SPACE\><br/>hj/ then \<SPACE\><br/> hj then \<SPACE\><br/>\<*\> then \<SPACE\>|horizontal joiner ("*" in JSesh, "juxtaposition" in MdC)|
@@ -50,7 +50,7 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 
  <img src="https://raw.githubusercontent.com/PhilHen/HieroglyphicKeyboards/refs/heads/main/images/inserts.png"  />
 
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | ts then \<SPACE\><br/>/ts then \<SPACE\><br/>ts/ then \<SPACE\>|insert the sign that follows at the top start (i.e. top left if writing left-to-right) of the sign that precedes the cursor|
 | /ti then \<SPACE\><br/>ti/ then \<SPACE\>|insert the sign that follows at the top of the sign that precedes the cursor|
@@ -64,7 +64,7 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 # Blank, lost and damaged signs
 
 ## Blanks
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | _ then \<SPACE\><br/>bf then \<SPACE\><br/>/bf then \<SPACE\><br/>bf/ then \<SPACE\>|Blank Full size|
 | bq then \<SPACE\><br/>/bq then \<SPACE\><br/>bq/ then \<SPACE\><br/>/bh then \<SPACE\><br/>bh/ then \<SPACE\>|Blank Quarter size = Blank Half size|
@@ -72,7 +72,7 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 
 ## Lost signs
 
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | l then \<SPACE\><br/>lf then \<SPACE\>|Lost sign Full size|
 | lfx then \<SPACE\><br/>/lfx then \<SPACE\><br/>lfx/ then \<SPACE\>|Lost sign Full size - wider (use for multiple signs in lacuna to avoid gaps between shaded areas)|
@@ -98,7 +98,7 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 # Cartouches, serekhs, <i>ḥw.t</i> enclosures
 
 ## Cartouches
-| Keyboard keys (azerty be) | Result | Unicode |
+| Keyboard keys (Belgian AZERTY) | Result | Unicode |
 | --- | --- | --- |
 | cb then \<SPACE\><br/>/cb then \<SPACE\><br/>cb/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is continued over the next signs| U+13379 U+1343C |
 | cbx then \<SPACE\><br/>/cbx then \<SPACE\><br/>cbx/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is NOT continued over the next signs| U+13379 |
@@ -114,7 +114,7 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)|  U+13287 |
 
 ## Serekhs, <i>ḥw.t</i> enclosure
-| Keyboard keys (azerty be) | Result | Unicode |
+| Keyboard keys (Belgian AZERTY) | Result | Unicode |
 | --- | --- | --- |
 | hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclosure is continued over the next signs)|U+13258 U+1343C |
 | hwtbb \<SPACE\><br/>/hwtbb \<SPACE\><br/>hwtbb/ \<SPACE\>|𓉙𓐼 HWT Bottom (low) enclosure Beginning (enclosure is continued over the next signs)|U+13259 U+1343C |
@@ -128,7 +128,7 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 
 
 ## Enclosure extension codes
-| Keyboard keys (azerty be) | Result | Unicode |
+| Keyboard keys (Belgian AZERTY) | Result | Unicode |
 | --- | --- | --- |
 | esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| U+1343C |
 | ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)| U+1343D |
@@ -137,7 +137,7 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 
 # Rotations and mirroring
 
-| Keyboard keys (azerty be) | Result |
+| Keyboard keys (Belgian AZERTY) | Result |
 | --- | --- |
 | 𓀀 then \<ALTGR\> + \<=>|Rotation (one step clockwise)|
 | 𓀀 then \<ALTGR\> + \<=> then \<ALTGR\> + \<=>|Rotation (two steps clockwise)|
@@ -160,7 +160,7 @@ Mirroring is achieved by appending /m (or m/) then \<SPACE\> to a hieroglyphic s
 These codes will only have an effect if the corresponding variant is defined in the unicode hieroglyphic set. Only A1 accepts all possible rotations and symmetries.
 
 # Transliteration
-| Keyboard keys (azerty be) | Result | 
+| Keyboard keys (Belgian AZERTY) | Result | 
 | --- | --- | 
 | \<ALTGR\>+\<a\>|ꜣ Alef (lower-case) |
 | \<SHIFT\>+\<ALTGR\>+\<a\>|Ꜣ Alef (upper-case) |
