@@ -128,7 +128,7 @@ TO BE COMPLETED
 # Rotations and mirroring
 
 | Keyboard keys (azerty be) | Result |
-| --- | --- | --- |
+| --- | --- |
 | 𓀀 then \<ALTGR\> + \<=>|Rotation (one step clockwise)|
 | 𓀀 then \<ALTGR\> + \<=> then \<ALTGR\> + \<=>|Rotation (two steps clockwise)|
 | ...|...|
