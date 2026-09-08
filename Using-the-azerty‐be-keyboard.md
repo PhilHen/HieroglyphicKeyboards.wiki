@@ -74,7 +74,10 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 | --- | --- |
 | l then \<SPACE\><br/>lf then \<SPACE\>|Lost sign Full size|
 | lfx then \<SPACE\><br/>/lfx then \<SPACE\><br/>lfx/ then \<SPACE\>|Lost sign Full size - wider (use for multiple signs in lacuna to avoid gaps between shaded areas)|
-
+| lq then \<SPACE\><br/>/lq then \<SPACE\><br/>lq/ then \<SPACE\>lh then \<SPACE\><br/>/lh then \<SPACE\><br/>lh/ then \<SPACE\>|Lost (shaded) area - Quarter/Half size|
+| lqx then \<SPACE\><br/>/lqx then \<SPACE\><br/>lqx/ then \<SPACE\>lhx then \<SPACE\><br/>/lhx then \<SPACE\><br/>lhx/ then \<SPACE\>|Lost (shaded) area - Quarter/Half size (should be wider but does not seem to work that way) |
+| lt then \<SPACE\><br/>/lt then \<SPACE\><br/>lt/ then \<SPACE\>|Lost (shaded) area - Tall|
+| ltx then \<SPACE\><br/>/ltx then \<SPACE\><br/>ltx/ then \<SPACE\>|Lost (shaded) area - Tall - wider (use for multiple signs in lacune to avoid gaps between shaded areas)|
 TO BE COMPLETED
 
 ## Damaged signs
