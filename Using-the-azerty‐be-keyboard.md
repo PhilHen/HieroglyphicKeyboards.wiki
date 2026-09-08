@@ -85,8 +85,8 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 
 | Keyboard keys (azerty be) | Result |
 | --- | --- |
-| cb then \<SPACE\><br/>/cb then \<SPACE\>cb/ then \<SPACE\>|Cartouche Beginning - cartouche is continued over the next signs|
-| cbx then \<SPACE\><br/>/cbx then \<SPACE\>cbx/ then \<SPACE\>|Cartouche Beginning - cartouche is NOT continued over the next signs|
+| cb then \<SPACE\><br/>/cb then \<SPACE\><br/>cb/ then \<SPACE\>|Cartouche Beginning - cartouche is continued over the next signs|
+| cbx then \<SPACE\><br/>/cbx then \<SPACE\><br/>cbx/ then \<SPACE\>|Cartouche Beginning - cartouche is NOT continued over the next signs|
 | esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)|
 | ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)|
 | ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)|
