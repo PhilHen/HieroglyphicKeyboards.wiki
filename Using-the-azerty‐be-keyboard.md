@@ -121,14 +121,29 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| \u{1343E} |
 | ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| \u{1343F} |
 
-
-𓉚
-
 # Transliteration
 
 TO BE COMPLETED
 
 # Mirroring and rotation
+
+Rotations are achieved
+* either with the key combination \<ALTGR\> + \<=>   (press repeatedly to increase rotation clockwise)
+* or by appending /45, /90, /135, /180, /225, /270 or /315 then \<SPACE\> to a hieroglyphic sign
+
+Mirroring is achieved by appending /m (or m/) then \<SPACE\> to a hieroglyphic sign.
+
+These codes will only have an effect if the corresponding variant is defined in the unicode hieroglyphic set.
+
+| Keyboard keys (azerty be) | Result |
+| --- | --- | --- |
+| 𓀀 then \<ALTGR\> + \<=>|Rotation (one step clockwise)|
+| 𓀀 then \<ALTGR\> + \<=> then \<ALTGR\> + \<=>|Rotation (two steps clockwise)|
+| ...|...|
+| 𓀀 then /45 then \<ALTGR\> then \<SPACE\>|Rotation (45° clockwise)|
+| 𓀀 then /90 then \<ALTGR\> then \<SPACE\>|Rotation (90° clockwise)|
+| 𓀀 then /135 then \<ALTGR\> then \<SPACE\>|Rotation (135° clockwise)|
+| 𓀀 then /180 then \<ALTGR\> then \<SPACE\>|Rotation (180° clockwise)|
 
 TO BE COMPLETED
 
