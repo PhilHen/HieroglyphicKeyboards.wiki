@@ -125,7 +125,21 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 
 TO BE COMPLETED
 
-# Mirroring and rotation
+# Rotations and mirroring
+
+| Keyboard keys (azerty be) | Result |
+| --- | --- | --- |
+| 𓀀 then \<ALTGR\> + \<=>|Rotation (one step clockwise)|
+| 𓀀 then \<ALTGR\> + \<=> then \<ALTGR\> + \<=>|Rotation (two steps clockwise)|
+| ...|...|
+| 𓀀 then /45 then \<SPACE\>|45° clockwise rotation|
+| 𓀀 then /90 then \<SPACE\>|90° clockwise rotation|
+| 𓀀 then /135 then \<SPACE\>|135° clockwise rotation|
+| 𓀀 then /180 then \<SPACE\>|180° clockwise rotation|
+| 𓀀 then /225 then \<SPACE\>|225° clockwise rotation|
+| 𓀀 then /270 then \<SPACE\>|270° clockwise rotation|
+| 𓀀 then /315 then \<SPACE\>|315° clockwise rotation|
+| 𓀀 then /m<br/>𓀀 then m/|Mirror sign that precedes the cursor|
 
 Rotations are achieved
 * either with the key combination \<ALTGR\> + \<=>   (press repeatedly to increase rotation clockwise)
@@ -133,18 +147,6 @@ Rotations are achieved
 
 Mirroring is achieved by appending /m (or m/) then \<SPACE\> to a hieroglyphic sign.
 
-These codes will only have an effect if the corresponding variant is defined in the unicode hieroglyphic set.
-
-| Keyboard keys (azerty be) | Result |
-| --- | --- | --- |
-| 𓀀 then \<ALTGR\> + \<=>|Rotation (one step clockwise)|
-| 𓀀 then \<ALTGR\> + \<=> then \<ALTGR\> + \<=>|Rotation (two steps clockwise)|
-| ...|...|
-| 𓀀 then /45 then \<ALTGR\> then \<SPACE\>|Rotation (45° clockwise)|
-| 𓀀 then /90 then \<ALTGR\> then \<SPACE\>|Rotation (90° clockwise)|
-| 𓀀 then /135 then \<ALTGR\> then \<SPACE\>|Rotation (135° clockwise)|
-| 𓀀 then /180 then \<ALTGR\> then \<SPACE\>|Rotation (180° clockwise)|
-
-TO BE COMPLETED
+These codes will only have an effect if the corresponding variant is defined in the unicode hieroglyphic set. Only A1 accepts all possible rotations and symmetries.
 
 
