@@ -55,7 +55,7 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 | te then \<SPACE\><br/>/te then \<SPACE\><br/>te/ then \<SPACE\>|insert the sign that follows at the top end (i.e. top right if writing left-to-right) of the sign that precedes the cursor|
 | /mi then \<SPACE\><br/>mi/ then \<SPACE\>|insert the sign that follows at the middle of the sign that precedes the cursor|
 | /bs then \<SPACE\><br/>bs/ then \<SPACE\>|insert the sign that follows at the bottom start (i.e. bottom left if writing left-to-right) of the sign that precedes the cursor|
-| /mi then \<SPACE\><br/>mi/ then \<SPACE\>|insert the sign that follows at the bottom of the sign that precedes the cursor|
+| /bi then \<SPACE\><br/>bi/ then \<SPACE\>|insert the sign that follows at the bottom of the sign that precedes the cursor|
 | be then \<SPACE\><br/>/be then \<SPACE\><br/>be/ then \<SPACE\>|insert the sign that follows at the bottom end (i.e. bottom right if writing left-to-right) of the sign that precedes the cursor|
 | om then \<SPACE\><br/>/om then \<SPACE\><br/>om/ then \<SPACE\>|overlay (stack) the sign that follows over the sign that precedes the cursor|
 
@@ -98,40 +98,40 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 ## Cartouches
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
-| cb then \<SPACE\><br/>/cb then \<SPACE\><br/>cb/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is continued over the next signs| \u{13379}\u{1343C} |
-| cbx then \<SPACE\><br/>/cbx then \<SPACE\><br/>cbx/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is NOT continued over the next signs| \u{13379} |
-| ce then \<SPACE\><br/>/ce then \<SPACE\><br/>ce/ then \<SPACE\>|Cartouche End (knotted) - with extension code (???)| \u{1343D}\u{1337A} |
-| cex then \<SPACE\><br/>/cex then \<SPACE\><br/>cex/ then \<SPACE\>|Cartouche End (knotted) - without extension code (???)| \u{1337A} |
-| crb then \<SPACE\><br/>/crb then \<SPACE\><br/>crb/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is continued over the next signs| \u{1342F}\u{1343C} |
-| crbx then \<SPACE\><br/>/crbx then \<SPACE\><br/>crbx/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is NOT continued over the next signs| \u{1342F} |
-| cre then \<SPACE\><br/>/cre then \<SPACE\><br/>cre/ then \<SPACE\>|Cartouche End (no knot) - with extension code (???)| \u{1343D}\u{1337B} |
-| crex then \<SPACE\><br/>/crex then \<SPACE\><br/>crex/ then \<SPACE\>|Cartouche End (no knot) - without extension code (???)| \u{1337B} |
-| cfb then \<SPACE\><br/>/cfb then \<SPACE\><br/>cfb/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is continued over the next signs| \u{13286}\u{1343E} |
-| cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| \u{13286} |
-| cfe then \<SPACE\><br/>/cfe then \<SPACE\><br/>cfe/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - with extension code (???)| \u{1343F}\u{13287} |
-| cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)| \u{13287} |
+| cb then \<SPACE\><br/>/cb then \<SPACE\><br/>cb/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is continued over the next signs| U+13379 U+1343C |
+| cbx then \<SPACE\><br/>/cbx then \<SPACE\><br/>cbx/ then \<SPACE\>|Cartouche Beginning (no knot) - cartouche is NOT continued over the next signs| U+13379 |
+| ce then \<SPACE\><br/>/ce then \<SPACE\><br/>ce/ then \<SPACE\>|Cartouche End (knotted) - with extension code (???)| U+1343D U+1337A |
+| cex then \<SPACE\><br/>/cex then \<SPACE\><br/>cex/ then \<SPACE\>|Cartouche End (knotted) - without extension code (???)| U+1337A |
+| crb then \<SPACE\><br/>/crb then \<SPACE\><br/>crb/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is continued over the next signs| U+1342F U+1343C |
+| crbx then \<SPACE\><br/>/crbx then \<SPACE\><br/>crbx/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is NOT continued over the next signs| U+1342F |
+| cre then \<SPACE\><br/>/cre then \<SPACE\><br/>cre/ then \<SPACE\>|Cartouche End (no knot) - with extension code (???)| U+1343D U+1337B |
+| crex then \<SPACE\><br/>/crex then \<SPACE\><br/>crex/ then \<SPACE\>|Cartouche End (no knot) - without extension code (???)| U+1337B |
+| cfb then \<SPACE\><br/>/cfb then \<SPACE\><br/>cfb/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is continued over the next signs| U+13286 U+1343E |
+| cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| U+13286 |
+| cfe then \<SPACE\><br/>/cfe then \<SPACE\><br/>cfe/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - with extension code (???)| U+1343F U+13287 |
+| cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)|  U+13287 |
 
 ## Serekhs, <i>ḥw.t</i> enclosure
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
-| hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclosure is continued over the next signs)|\u{13258}\u{1343C} |
-| hwtbb \<SPACE\><br/>/hwtbb \<SPACE\><br/>hwtbb/ \<SPACE\>|𓉙𓐼 HWT Bottom (low) enclosure Beginning (enclosure is continued over the next signs)|\u{13259}\u{1343C} |
-| hwttb \<SPACE\><br/>/hwttb \<SPACE\><br/>hwttb/ \<SPACE\>|𓉚𓐼 HWT Top (high) enclosure Beginning (enclosure is continued over the next signs)|\u{1325A}\u{1343C} |
-| hwtbe \<SPACE\><br/>/hwtbe \<SPACE\><br/>hwtbe/ \<SPACE\>|HWT Bottom (low) enclosure End|\u{1343D}\u{1325C} |
-| hwtte \<SPACE\><br/>/hwtte \<SPACE\><br/>hwtte/ \<SPACE\>|HWT Top (high) enclosure End|\u{1343D}\u{1325B} |
-| hwte \<SPACE\><br/>/hwte \<SPACE\><br/>hwte/ \<SPACE\>|HWT enclosure End|\u{1343D}\u{1325D} |
-| hwtfb \<SPACE\><br/>/hwtfb \<SPACE\><br/>hwtfb/ \<SPACE\>|𓊈𓐾 HWT walled (crenelated) enclosure Beginning (enclosure is continued over the next signs)|\u{13288}\u{1343E} |
-| hwtfe \<SPACE\><br/>/hwtfe \<SPACE\><br/>hwtfe/ \<SPACE\>|HWT walled (crenelated) enclosure End|\u{1343F}\u{13289} |
+| hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclosure is continued over the next signs)|U+13258 U+1343C |
+| hwtbb \<SPACE\><br/>/hwtbb \<SPACE\><br/>hwtbb/ \<SPACE\>|𓉙𓐼 HWT Bottom (low) enclosure Beginning (enclosure is continued over the next signs)|U+13259 U+1343C |
+| hwttb \<SPACE\><br/>/hwttb \<SPACE\><br/>hwttb/ \<SPACE\>|𓉚𓐼 HWT Top (high) enclosure Beginning (enclosure is continued over the next signs)| U+1325A U+1343C |
+| hwtbe \<SPACE\><br/>/hwtbe \<SPACE\><br/>hwtbe/ \<SPACE\>|HWT Bottom (low) enclosure End|U+1343D U+1325C |
+| hwtte \<SPACE\><br/>/hwtte \<SPACE\><br/>hwtte/ \<SPACE\>|HWT Top (high) enclosure End|U+1343D U+1325B |
+| hwte \<SPACE\><br/>/hwte \<SPACE\><br/>hwte/ \<SPACE\>|HWT enclosure End|U+1343D U+1325D |
+| hwtfb \<SPACE\><br/>/hwtfb \<SPACE\><br/>hwtfb/ \<SPACE\>|𓊈𓐾 HWT walled (crenelated) enclosure Beginning (enclosure is continued over the next signs)|U+13288 U+1343E |
+| hwtfe \<SPACE\><br/>/hwtfe \<SPACE\><br/>hwtfe/ \<SPACE\>|HWT walled (crenelated) enclosure End|U+1343F U+13289 |
 
 
 
 ## Enclosure extension codes
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
-| esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| \u{1343C} |
-| ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)| \u{1343D} |
-| ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| \u{1343E} |
-| ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| \u{1343F} |
+| esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| U+1343C |
+| ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)| U+1343D |
+| ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| U+1343E |
+| ewe then \<SPACE\>|Enclosure (Walled = crenelated) End (not needed for simple walled cartouches - use cfe/ or cfex/)| U+1343F |
 
 # Rotations and mirroring
 
@@ -164,8 +164,8 @@ These codes will only have an effect if the corresponding variant is defined in 
 | \<SHIFT\>+\<ALTGR\>+\<a\>|Ꜣ Alef (upper-case) |
 | \<ALTGR\>+\<i\>|ꞽ Yod (lower-case) |
 | \<SHIFT\>+\<ALTGR\>+\<i\>|Ꞽ Yod (upper-case) |
-| \<ALTGR\>+\<ù\>|ꜣ Ayin(lower-case) |
-| \<SHIFT\>+\<ALTGR\>+\<ù\>|Ꜣ Ayin(upper-case) |
+| \<ALTGR\>+\<ù\>|ꜥ Ayin(lower-case) |
+| \<SHIFT\>+\<ALTGR\>+\<ù\>|Ꜥ Ayin(upper-case) |
 | \<ALTGR\>+\<h\>|ḥ (h dot lower-case)|
 | \<SHIFT\>+\<ALTGR\>+\<h\>|Ḥ (h dot upper-case) |
 | \<ALTGR\>+\<h\> then \<ALTGR\>+\<h\> |ḫ (h round lower-case - keep altgr pressed and hit h twice)|
