@@ -91,6 +91,8 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | cex then \<SPACE\><br/>/cex then \<SPACE\><br/>cex/ then \<SPACE\>|Cartouche End (knotted) - without extension code (???)| \u{1337A} |
 | crb then \<SPACE\><br/>/crb then \<SPACE\><br/>crb/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is continued over the next signs| \u{1342F}\u{1343C} |
 | crbx then \<SPACE\><br/>/crbx then \<SPACE\><br/>crbx/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is NOT continued over the next signs| \u{1342F} |
+| cfb then \<SPACE\><br/>/cfb then \<SPACE\><br/>cfb/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is continued over the next signs| \u{1342F}\u{1343C} |
+| cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| \u{1342F} |
 | cre then \<SPACE\><br/>/cre then \<SPACE\><br/>cre/ then \<SPACE\>|Cartouche End (no knot) - with extension code (???)| \u{1343D}\u{1337B} |
 | crex then \<SPACE\><br/>/crex then \<SPACE\><br/>crex/ then \<SPACE\>|Cartouche End (no knot) - without extension code (???)| \u{1337B} |
 | esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| \u{1343C} |
