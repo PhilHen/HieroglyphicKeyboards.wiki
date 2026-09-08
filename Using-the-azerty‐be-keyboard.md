@@ -91,10 +91,12 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | cex then \<SPACE\><br/>/cex then \<SPACE\><br/>cex/ then \<SPACE\>|Cartouche End (knotted) - without extension code (???)| \u{1337A} |
 | crb then \<SPACE\><br/>/crb then \<SPACE\><br/>crb/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is continued over the next signs| \u{1342F}\u{1343C} |
 | crbx then \<SPACE\><br/>/crbx then \<SPACE\><br/>crbx/ then \<SPACE\>|Cartouche Beginning (knotted) - cartouche is NOT continued over the next signs| \u{1342F} |
-| cfb then \<SPACE\><br/>/cfb then \<SPACE\><br/>cfb/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is continued over the next signs| \u{1342F}\u{1343C} |
-| cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| \u{1342F} |
 | cre then \<SPACE\><br/>/cre then \<SPACE\><br/>cre/ then \<SPACE\>|Cartouche End (no knot) - with extension code (???)| \u{1343D}\u{1337B} |
 | crex then \<SPACE\><br/>/crex then \<SPACE\><br/>crex/ then \<SPACE\>|Cartouche End (no knot) - without extension code (???)| \u{1337B} |
+| cfb then \<SPACE\><br/>/cfb then \<SPACE\><br/>cfb/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is continued over the next signs| \u{13286}\u{1343E} |
+| cfbx then \<SPACE\><br/>/cfbx then \<SPACE\><br/>cfbx/ then \<SPACE\>|Cartouche Beginning (walled=crenelated - no knot) - cartouche is NOT continued over the next signs| \u{13286} |
+| cfe then \<SPACE\><br/>/cfe then \<SPACE\><br/>cfe/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - with extension code (???)| \u{1343F}\u{13287} |
+| cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)| \u{13287} |
 | esb then \<SPACE\>|Enclosure (Simple) Begin (not needed for simple cartouches - use cb/ or cbx/)| \u{1343C} |
 | ese then \<SPACE\>|Enclosure (Simple) End (not needed for simple cartouches - use ce/ or cex/)| \u{1343D} |
 | ewb then \<SPACE\>|Enclosure (Walled = crenelated) Begin (not needed for simple walled cartouches - use cfb/ or cfbx/)| \u{1343E} |
