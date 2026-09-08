@@ -169,7 +169,9 @@ These codes will only have an effect if the corresponding variant is defined in 
 | \<ALTGR\>+\<h\>|ḥ (h dot lower-case)|
 | \<SHIFT\>+\<ALTGR\>+\<h\>|Ḥ (h dot upper-case) |
 | \<ALTGR\>+\<h\> then \<ALTGR\>+\<h\> |ḫ (h round lower-case - keep altgr pressed and hit h twice)|
-| \<SHIFT\>+\<ALTGR\>+\<h\> then \<SHIFT\>+\<ALTGR\>+\<h\>|Ḫ (h round upper-cas - keep altgr and shift pressed and hit h twice) |
+| \<SHIFT\>+\<ALTGR\>+\<h\> then \<SHIFT\>+\<ALTGR\>+\<h\>|Ḫ (h round upper-case - keep altgr and shift pressed and hit h twice) |
+| \<ALTGR\>+\<h\> then \<ALTGR\>+\<h\> then \<ALTGR\>+\<h\> |ẖ (h bar lower-case - keep altgr pressed and hit h thrice)|
+| \<SHIFT\>+\<ALTGR\>+\<h\> then \<SHIFT\>+\<ALTGR\>+\<h\> then \<SHIFT\>+\<ALTGR\>+\<h\>|H̱ (h round upper-case - keep altgr and shift pressed and hit h thrice) |
 | \<ALTGR\>+\<s\>|š (lower-case)|
 | \<SHIFT\>+\<ALTGR\>+\<s\>|Š (upper-case) |
 | \<ALTGR\>+\<t\>|ḏ (d bar lower-case)|
