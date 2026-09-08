@@ -6,6 +6,8 @@ What follows is based on the Azerty Belgian keyboard layout.
 * "then" means keypresses are successive
 * key combinations in the same cell of the table are alternatives producing the same result
 
+Note that some of the shortcuts actually produce a sequence of two unicode codepoints (like /lfx for "lost sign extended"). In those cases, you will need two backspaces to erase them.
+
 # Gardiner signs
 
 | Keyboard keys (azerty be) | Result |
@@ -67,6 +69,11 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 
 
 ## Lost signs
+
+| Keyboard keys (azerty be) | Result |
+| --- | --- |
+| l then \<SPACE\><br/>lf then \<SPACE\>|Lost sign Full size|
+| lfx then \<SPACE\><br/>/lfx then \<SPACE\><br/>lfx/ then \<SPACE\>|Lost sign Full size - wider (use for multiple signs in lacuna to avoid gaps between shaded areas)|
 
 TO BE COMPLETED
 
