@@ -6,7 +6,7 @@ What follows is based on the Azerty Belgian keyboard layout.
 * "then" means keypresses are successive
 * key combinations in the same cell of the table are alternatives producing the same result
 
-## Gardiner signs
+# Gardiner signs
 
 | Keyboard keys (azerty be) | Result |
 | --- | --- |
@@ -23,7 +23,7 @@ In general, individual signs can be entered:
 * variants are usually referred using the "O29a" convention
 * using [phonetic shortcuts](https://htmlpreview.github.io/?https://github.com/PhilHen/HieroglyphicKeyboards/blob/main/Jsesh_phonetic_shortcuts.html), cycling using \<SPACE\>. These phonetic shortcuts have been extracted from JSesh. 
   
-## Brackets
+# Brackets
 | Keyboard keys (azerty be) | Result |
 | --- | --- |
 | \<ALTGR\> + \<^\>|⸢ TOP LEFT HALF BRACKET|
@@ -33,7 +33,7 @@ In general, individual signs can be entered:
 | \<SHIFT\> + \<ALTGR\> + \<^\>|⟦ MATHEMATICAL LEFT WHITE SQUARE BRACKET|
 | \<SHIFT\> + \<ALTGR\> + \<$\>|⟧ MATHEMATICAL RIGHT WHITE SQUARE BRACKET|
 
-## Format controls
+# Format controls
 See https://unicode.org/charts/PDF/U13430.pdf 
 | Keyboard keys (azerty be) | Result |
 | --- | --- |
@@ -57,20 +57,20 @@ Inserts can be done at 7 positions, as illustrated below. Note that it is prefer
 | be then \<SPACE\><br/>/be then \<SPACE\><br/>be/ then \<SPACE\>|insert the sign that follows at the bottom end (i.e. bottom right if writing left-to-right) of the sign that precedes the cursor|
 | om then \<SPACE\><br/>/om then \<SPACE\><br/>om/ then \<SPACE\>|overlay (stack) the sign that follows over the sign that precedes the cursor|
 
-## Blank, lost and damaged signs
+# Blank, lost and damaged signs
 
-### Blanks
+## Blanks
 | Keyboard keys (azerty be) | Result |
 | --- | --- |
 | _ then \<SPACE\><br/>bf then \<SPACE\><br/>/bf then \<SPACE\><br/>bf/ then \<SPACE\>|Blank Full size|
 | bq then \<SPACE\><br/>/bq then \<SPACE\><br/>bq/ then \<SPACE\><br/>/bh then \<SPACE\><br/>bh/ then \<SPACE\>|Blank Quarter size = Blank Half size|
 
 
-### Lost signs
+## Lost signs
 
 TO BE COMPLETED
 
-### Damaged signs
+## Damaged signs
 Signs are shaded quarter by quarter. Quarters are numbered 1 to 4 (see image below)
 
  <img src="https://raw.githubusercontent.com/PhilHen/HieroglyphicKeyboards/refs/heads/main/images/4quadrants.png"  />
