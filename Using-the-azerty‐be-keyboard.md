@@ -99,6 +99,12 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 | cfe then \<SPACE\><br/>/cfe then \<SPACE\><br/>cfe/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - with extension code (???)| \u{1343F}\u{13287} |
 | cfex then \<SPACE\><br/>/cfex then \<SPACE\><br/>cfex/ then \<SPACE\>|Cartouche End (walled=crenelated - no knot) - without extension code (???)| \u{13287} |
 
+## Serekhs, <i>ḥw.t</i> enclosure
+| Keyboard keys (azerty be) | Result | Unicode |
+| --- | --- | --- |
+| hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclose is continued over the next signs)|\u{13258}\u{1343C} |
+
+
 ## Enclosure extension codes
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
