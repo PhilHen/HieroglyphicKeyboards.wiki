@@ -2,7 +2,7 @@
 Signs encoding is similar to JSesh. Except for Egyptian hieroglyph Format Controls described below, the keystrokes listed inn this document operate on the character or characters (Latin or hieroglyphic) immediately preceding the cursor.
 The examples below use the **Belgian AZERTY keyboard layout**. 
 
-*`<v>` denotes the key labelled `v` on a Belgian AZERTY keyboard
+* `<v>` denotes the key labelled `v` on a Belgian AZERTY keyboard
 * abc means the text abc, typed in the usual manner
 * \+ means keypresses are simultaneous
 * "then" means keypresses are successive
