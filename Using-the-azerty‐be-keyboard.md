@@ -1,6 +1,6 @@
 Signs encoding is similar to JSesh. Except for Egyptian hieroglyph format controls (see below), the keystrokes listed below act on the character (latin or hieroglyphic) immediately preceding the cursor.
 What follows is based on the Azerty Belgian keyboard layout. 
-*\<v\> means the key "v"
+*\<v\> means the key labelled "v" on an Azerty Belgian keyboard
 * abc means the text abc, typed in the usual manner
 * \+ means keypresses are simultaneous
 * "then" means keypresses are successive
