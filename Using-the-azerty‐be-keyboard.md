@@ -81,7 +81,7 @@ In order to shade quarters 1, 2 and 4 of sign A1, you can type
 
 Please note shading applies to quarters of the sign that precedes the cursor, not the whole quadrat.
 
-# Cartouches
+# Cartouches, serekhs, <i>ḥw.t</i> enclosures
 
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
