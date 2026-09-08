@@ -102,7 +102,11 @@ Please note shading applies to quarters of the sign that precedes the cursor, no
 ## Serekhs, <i>ḥw.t</i> enclosure
 | Keyboard keys (azerty be) | Result | Unicode |
 | --- | --- | --- |
-| hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclose is continued over the next signs)|\u{13258}\u{1343C} |
+| hwtb \<SPACE\><br/>/hwtb \<SPACE\><br/>hwtb/ \<SPACE\>|𓉘𓐼 HWT enclosure Beginning (enclosure is continued over the next signs)|\u{13258}\u{1343C} |
+| hwtbb \<SPACE\><br/>/hwtbb \<SPACE\><br/>hwtbb/ \<SPACE\>|𓉙𓐼 HWT Bottom (low) enclosure Beginning (enclosure is continued over the next signs)|\u{13259}\u{1343C} |
+| hwttb \<SPACE\><br/>/hwttb \<SPACE\><br/>hwttb/ \<SPACE\>|𓉙𓐼 HWT Top (high) enclosure Beginning (enclosure is continued over the next signs)|\u{1325A}\u{1343C} |
+| hwte \<SPACE\><br/>/hwte \<SPACE\><br/>hwte/ \<SPACE\>|𓐽𓉝 HWT enclosure End|\u{1343D}\u{1325D} |
+
 
 
 ## Enclosure extension codes
